@@ -1,0 +1,78 @@
+/* Custom styles for User Management System */
+
+/* Ensure proper text colors */
+body {
+    color: #333 !important;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Override any white text issues */
+.text-dark, .text-muted, .text-primary, .text-secondary {
+    color: inherit !important;
+}
+
+/* Ensure form elements have proper colors */
+.form-control {
+    color: #333 !important;
+    background-color: #fff !important;
+}
+
+.form-label {
+    color: #333 !important;
+}
+
+/* Ensure buttons have proper colors */
+.btn {
+    color: #fff !important;
+}
+
+.btn-outline-secondary {
+    color: #6c757d !important;
+    border-color: #6c757d !important;
+}
+
+/* Ensure navbar text is visible */
+.navbar-brand, .nav-link {
+    color: #333 !important;
+}
+
+/* Ensure table text is visible */
+.table {
+    color: #333 !important;
+}
+
+.table th {
+    color: #fff !important;
+}
+
+/* Ensure modal text is visible */
+.modal-body {
+    color: #333 !important;
+}
+
+.modal-title {
+    color: #333 !important;
+}
+
+/* Ensure dropdown text is visible */
+.dropdown-menu {
+    color: #333 !important;
+}
+
+.dropdown-item {
+    color: #333 !important;
+}
+
+/* Ensure card text is visible */
+.card {
+    color: #333 !important;
+}
+
+.card-body {
+    color: #333 !important;
+}
+
+/* Ensure badge text is visible */
+.badge {
+    color: #fff !important;
+}
